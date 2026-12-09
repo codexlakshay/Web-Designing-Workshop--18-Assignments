@@ -95,7 +95,7 @@ Assignments 17 and 18 use `submit.php` as the form submission endpoint. Client-s
 
 **LAKSHAY AGARWAL**
 
-GitHub: [https://github.com/codexlakshay/codexlakshay/blob/567e434c3a5f3fb5242c019806952e13f565cbd7/README.md)
+GitHub: (https://github.com/codexlakshay/codexlakshay/blob/567e434c3a5f3fb5242c019806952e13f565cbd7/README.md)
 
 ## 📜 License
 
